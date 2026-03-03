@@ -1,0 +1,14 @@
+name = "jsonbin"
+compatibility_date = "2024-06-01"
+compatibility_flags = ["nodejs_compat"]
+logpush = true
+
+kv_namespaces = [
+  { binding = "JSONBIN", id = "75f682f6158741e68899d6e4aab2b6b7", preview_id = "75f682f6158741e68899d6e4aab2b6b7" }
+]
+
+[vars]
+DEFAULT_AUTHORIZATION = "readwise_reader_daily::*=r"
+
+[observability.logs]
+enabled = true

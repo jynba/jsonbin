@@ -1,0 +1,35 @@
+{
+  "name": "jsonbin",
+  "scripts": {
+    "dev": "wrangler dev src/index.ts",
+    "deploy": "wrangler deploy --minify src/index.ts",
+    "prepare": "husky install",
+    "prettier": "prettier --list-different .",
+    "prettier:fix": "prettier --write ."
+  },
+  "dependencies": {
+    "hono": "^4.12.3",
+    "http-status-codes": "^2.3.0",
+    "json-merge-patch": "^1.0.2",
+    "jsonpath": "^1.1.1",
+    "lodash-es": "^4.17.21",
+    "uuid25": "^0.1.4",
+    "uuidv7": "^0.6.3"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20241112.0",
+    "@ianvs/prettier-plugin-sort-imports": "^4.1.1",
+    "@types/json-merge-patch": "^0.0.10",
+    "@types/jsonpath": "^0.2.4",
+    "@types/lodash-es": "^4.17.12",
+    "husky": "^8.0.3",
+    "lint-staged": "^15.2.0",
+    "prettier": "^3.1.1",
+    "wrangler": "^4.69.0"
+  },
+  "lint-staged": {
+    "*.(js|mjs|jsx|ts|tsx|css|json|html)": [
+      "npx prettier --write"
+    ]
+  }
+}
